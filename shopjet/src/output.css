@@ -379,6 +379,15 @@
   .my-6 {
     margin-block: calc(var(--spacing) * 6);
   }
+  .my-\[4px\] {
+    margin-block: 4px;
+  }
+  .my-\[6px\] {
+    margin-block: 6px;
+  }
+  .my-\[12px\] {
+    margin-block: 12px;
+  }
   .my-\[60px\] {
     margin-block: 60px;
   }
@@ -1153,6 +1162,21 @@
   .bg-\[url\(\.\.\/assets\/img\/home\/productbg1\.webp\)\] {
     background-image: url(../assets/img/home/productbg1.webp);
   }
+  .bg-\[url\(\.\.\/assets\/img\/home\/productbg2\.webp\)\] {
+    background-image: url(../assets/img/home/productbg2.webp);
+  }
+  .bg-\[url\(\.\.\/assets\/img\/home\/productofferbg1\.webp\)\] {
+    background-image: url(../assets/img/home/productofferbg1.webp);
+  }
+  .bg-\[url\(\.\.\/assets\/img\/home\/productofferbg2\.webp\)\] {
+    background-image: url(../assets/img/home/productofferbg2.webp);
+  }
+  .bg-\[url\(\.\.\/assets\/img\/home\/productofferbg3\.webp\)\] {
+    background-image: url(../assets/img/home/productofferbg3.webp);
+  }
+  .bg-\[url\(\.\.\/assets\/img\/home\/productofferbg4\.webp\)\] {
+    background-image: url(../assets/img/home/productofferbg4.webp);
+  }
   .bg-\[url\(\.\.\/assets\/img\/product\/page-hero\.png\)\] {
     background-image: url(../assets/img/product/page-hero.png);
   }
@@ -1161,6 +1185,9 @@
   }
   .bg-center {
     background-position: center;
+  }
+  .bg-right {
+    background-position: right;
   }
   .bg-no-repeat {
     background-repeat: no-repeat;
@@ -1255,6 +1282,9 @@
   .py-6 {
     padding-block: calc(var(--spacing) * 6);
   }
+  .py-7 {
+    padding-block: calc(var(--spacing) * 7);
+  }
   .py-8 {
     padding-block: calc(var(--spacing) * 8);
   }
@@ -1311,6 +1341,18 @@
   }
   .pb-10 {
     padding-bottom: calc(var(--spacing) * 10);
+  }
+  .pb-14 {
+    padding-bottom: calc(var(--spacing) * 14);
+  }
+  .pb-24 {
+    padding-bottom: calc(var(--spacing) * 24);
+  }
+  .pb-40 {
+    padding-bottom: calc(var(--spacing) * 40);
+  }
+  .pb-50 {
+    padding-bottom: calc(var(--spacing) * 50);
   }
   .pb-\[20px\] {
     padding-bottom: 20px;
@@ -1381,6 +1423,9 @@
   }
   .text-\[12px\] {
     font-size: 12px;
+  }
+  .text-\[13px\] {
+    font-size: 13px;
   }
   .text-\[14px\] {
     font-size: 14px;
@@ -2139,11 +2184,6 @@
       flex-direction: row;
     }
   }
-  .lg\:items-start {
-    @media (width >= 64rem) {
-      align-items: flex-start;
-    }
-  }
   .lg\:text-left {
     @media (width >= 64rem) {
       text-align: left;
@@ -2153,6 +2193,11 @@
     @media (width >= 64rem) {
       font-size: var(--text-3xl);
       line-height: var(--tw-leading, var(--text-3xl--line-height));
+    }
+  }
+  .lg\:text-\[20px\] {
+    @media (width >= 64rem) {
+      font-size: 20px;
     }
   }
   .lg\:text-\[22px\] {
@@ -2203,6 +2248,11 @@
   .xl\:hidden {
     @media (width >= 80rem) {
       display: none;
+    }
+  }
+  .xl\:grid-cols-4 {
+    @media (width >= 80rem) {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
     }
   }
 }
